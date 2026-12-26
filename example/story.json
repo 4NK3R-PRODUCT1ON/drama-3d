@@ -1,0 +1,8 @@
+{"title": "BUS TERAKHIR", "badge": "Lala",
+ "cast": {"lala": {"name": "LALA"}, "pak": {"name": "PAK TUA"}},
+ "lines": [
+  {"who": "lala", "text": "Sudah jam sebelas, busnya belum juga datang.", "think": true},
+  {"who": "pak", "text": "Kamu menunggu bus nomor tujuh, Nak?", "card": {"label": "ANEH", "text": "Halte ini sudah ditutup"}},
+  {"who": "lala", "text": "Iya, Pak. Bapak kok tahu?"}
+ ],
+ "ending": {"label": "PERTANYAANNYA", "text": "Siapa bapak itu?"}}
